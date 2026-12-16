@@ -1,6 +1,6 @@
-## Hiii there 👋
+## Hiii there 👋, I'm Eleojo, a Penetration Tester & Offensive Security Engineer
 
-I'm Eleojo and I'm all about network Intelligence, Web Security, Adversarial Thinking & Offensive Red Security 
+...and I'm all about network Intelligence, Web Security, Adversarial Thinking & Offensive Red Security 
 
 Behind every secure system is an understanding of how it can be compromised.
 
@@ -35,9 +35,12 @@ It demands the ability to understand attack paths, validate exploitability, esta
 
 Precision over assumptions. Evidence over speculation. Depth over noise.
 
-୨ৎ CONNECT with here on 
-X :
- [LinkedIn](:https://www.linkedin.com/in/ayomide-adetola-510739242/)
-Medium :
+👾CONNECT with here on 
 
-The objective is not merely to find the weakness. It is to understand everything it makes possible. ♡-
+[X](https://x.com/dgirlfromsaturn)
+
+[LinkedIn](https://www.linkedin.com/in/ayomide-adetola-510739242/)
+
+[Medium](medium.com/@ayomideadetola88)
+
+They say to catch a thief, you must think like one. For me, the objective is not merely to find the weakness, it's to understand everything it makes possible.
