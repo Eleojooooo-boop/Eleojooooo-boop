@@ -1,16 +1,43 @@
-## Hi there 👋
+## Hiii there 👋
 
-<!--
-**Eleojooooo-boop/Eleojooooo-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Eleojo and I'm all about network Intelligence, Web Security, Adversarial Thinking & Offensive Red Security 
 
-Here are some ideas to get you started:
+Behind every secure system is an understanding of how it can be compromised.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I operate at the intersection of offensive security, vulnerability research and adversarial thinking. My work centres on dissecting attack surfaces, uncovering exploitable weaknesses and evaluating the security of network infrastructures and web applications.
+
+I approach security with an attacker's curiosity, an analyst's discipline and an engineer's precision.
+
+🥀AREAS OF EXPERTISE
+
+- Network Penetration Testing
+- Web Application Security
+- Vulnerability Discovery & Exploitation
+- Reconnaissance & Advanced Enumeration
+- Attack Surface Analysis
+- Security Assessment & Remediation
+
+🥀TECHNICAL ARSENAL
+
+Network Security: Nmap · Wireshark · Netcat · TCP/IP · DNS
+
+Web Application Security: Burp Suite · OWASP ZAP · FFUF · Gobuster · Nikto
+
+Exploitation & Analysis: Metasploit · SQLmap · OWASP Top 10 · CVSS
+
+Scripting & Environments: Python · Bash · Linux · Kali Linux · Git
+
+🥀THE STANDARD
+
+I believe exceptional security work goes beyond identifying vulnerabilities.
+
+It demands the ability to understand attack paths, validate exploitability, establish business impact and translate technical findings into actionable security intelligence.
+
+Precision over assumptions. Evidence over speculation. Depth over noise.
+
+୨ৎ CONNECT with here on 
+X :
+LinkedIn :https://www.linkedin.com/in/ayomide-adetola-510739242/
+Medium :
+
+The objective is not merely to find the weakness. It is to understand everything it makes possible. ♡-
