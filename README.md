@@ -37,7 +37,7 @@ Precision over assumptions. Evidence over speculation. Depth over noise.
 
 ୨ৎ CONNECT with here on 
 X :
-LinkedIn :https://www.linkedin.com/in/ayomide-adetola-510739242/
+ [LinkedIn](:https://www.linkedin.com/in/ayomide-adetola-510739242/)
 Medium :
 
 The objective is not merely to find the weakness. It is to understand everything it makes possible. ♡-
