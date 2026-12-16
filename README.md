@@ -2,11 +2,9 @@
 
 ...and I'm all about network Intelligence, Web Security, Adversarial Thinking & Offensive Red Security 
 
-Behind every secure system is an understanding of how it can be compromised.
 
 I operate at the intersection of offensive security, vulnerability research and adversarial thinking. My work centres on dissecting attack surfaces, uncovering exploitable weaknesses and evaluating the security of network infrastructures and web applications.
 
-I approach security with an attacker's curiosity, an analyst's discipline and an engineer's precision.
 
 🥀AREAS OF EXPERTISE
 
@@ -33,9 +31,8 @@ I believe exceptional security work goes beyond identifying vulnerabilities.
 
 It demands the ability to understand attack paths, validate exploitability, establish business impact and translate technical findings into actionable security intelligence.
 
-Precision over assumptions. Evidence over speculation. Depth over noise.
 
-👾CONNECT with here on 
+👾 Let's connect.
 
 [X](https://x.com/dgirlfromsaturn)
 
@@ -43,4 +40,4 @@ Precision over assumptions. Evidence over speculation. Depth over noise.
 
 [Medium](medium.com/@ayomideadetola88)
 
-They say to catch a thief, you must think like one. For me, the objective is not merely to find the weakness, it's to understand everything it makes possible.
+Securing People, Online and Offline, one day at a time.☘️
